@@ -1,7 +1,7 @@
 {
   "name": "@weself/spine-oracle",
   "version": "0.1.0",
-  "description": "Weself Spine Corridor Oracle, protocol-native x402 seller endpoint, MCP tool descriptor, and Agent Buyer Loop harness on Arc Testnet.",
+  "description": "Corridor comparison oracle and EIP-3009 x402 quote endpoint on Arc Testnet.",
   "type": "module",
   "main": "src/index.js",
   "scripts": {
